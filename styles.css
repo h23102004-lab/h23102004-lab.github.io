@@ -40,6 +40,7 @@ body {
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 ::selection {
@@ -194,6 +195,11 @@ a:hover {
   .site-nav a {
     padding: 4px 0;
     font-size: 0.9rem;
+  }
+
+  .site-nav a.btn-primary {
+    color: #ffffff;
+    padding: 6px 14px;
   }
 }
 
@@ -373,6 +379,8 @@ p {
   border-radius: var(--radius-md);
   padding: 24px;
   position: relative;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .hero-panel-accent {
@@ -529,6 +537,7 @@ p {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 22px;
+  min-width: 0;
 }
 
 .stat-rows {
@@ -574,9 +583,10 @@ p {
 
 .proof-links a {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 6px 12px;
   padding: 10px 12px;
   background-color: var(--bg);
   border: 1px solid var(--border);
@@ -584,6 +594,7 @@ p {
   text-decoration: none;
   color: var(--text);
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
 }
 
 .proof-links a:hover {
@@ -596,7 +607,6 @@ p {
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--primary);
-  white-space: nowrap;
 }
 
 /* Tables */
