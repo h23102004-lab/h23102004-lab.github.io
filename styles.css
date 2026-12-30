@@ -578,44 +578,74 @@ p {
   color: #b7cef0;
 }
 
-/* Character SVG Animations */
-.char-svg {
+/* Gouache Illustration Images (multiply blends white paper cleanly into pastel canvas) */
+.gouache-img {
+  display: block;
   width: 100%;
-  max-width: 240px;
   height: auto;
-  overflow: visible;
+  mix-blend-mode: multiply;
+  user-select: none;
+  pointer-events: none;
+}
+
+.gouache-hero {
+  max-width: 410px;
+  margin-inline: auto;
+}
+
+.gouache-char-sm {
+  max-width: 160px;
+  margin-inline: auto;
+}
+
+.gouache-char-md {
+  max-width: 240px;
+  margin-inline: auto;
+}
+
+.gouache-map {
+  max-width: 210px;
+  margin-inline: auto;
+}
+
+.map-visual-wrap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* unslop-anything-ignore status-dot */
+.map-pulse-dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--pink-accent);
+  border: 2px solid #ffffff;
+  animation: dot-blink 2s ease-in-out infinite;
 }
 
 .char-float {
   animation: char-bob 3.6s ease-in-out infinite;
 }
 
-.char-hair {
-  transform-origin: 120px 62px;
-  animation: hair-sway 3.2s ease-in-out infinite;
-}
-
-.char-skirt {
-  transform-origin: 120px 140px;
-  animation: skirt-sway 2.8s ease-in-out infinite;
-}
-
 .char-shadow {
-  transform-origin: center;
+  width: 96px;
+  height: 14px;
+  margin: -10px auto 0;
+  border-radius: 999px;
+  background: rgba(22, 51, 94, 0.14);
   animation: ground-shadow 2.2s ease-in-out infinite;
 }
 
 .char-run-bob {
-  animation: run-bob 0.85s ease-in-out infinite;
+  animation: run-bob 0.9s ease-in-out infinite;
 }
 
 .char-jump-bob {
   animation: jump-arc 2.1s ease-in-out infinite;
-}
-
-.char-wave-arm {
-  transform-origin: 152px 118px;
-  animation: arm-wave 1.5s ease-in-out infinite;
 }
 
 @keyframes char-bob {
