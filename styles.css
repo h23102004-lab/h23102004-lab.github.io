@@ -30,6 +30,8 @@
 html {
   scroll-behavior: smooth;
   color-scheme: light;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -40,6 +42,7 @@ body {
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  max-width: 100%;
   overflow-x: clip;
 }
 
@@ -578,7 +581,12 @@ p {
   padding: 0;
   margin: 12px 0 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
+}
+
+.proof-links li {
+  min-width: 0;
 }
 
 .proof-links a {
